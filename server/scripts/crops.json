@@ -1,0 +1,1022 @@
+[
+  {
+    "_id": "6b1d8f7ebea9bb43d5235794",
+    "ampisId": "601.1",
+    "category": "Dairy",
+    "nameNepali": "गाईको दुध"
+  },
+  {
+    "_id": "6b1d8f7ebea9bb43d5235796",
+    "ampisId": "602",
+    "category": "Dairy",
+    "nameNepali": "घ्यु"
+  },
+  {
+    "_id": "6b1d8f7ebea9bb43d5235798",
+    "ampisId": "604",
+    "category": "Dairy",
+    "nameNepali": "छुर्पी"
+  },
+  {
+    "_id": "6b1d8f7ebea9bb43d5235797",
+    "ampisId": "603",
+    "category": "Dairy",
+    "nameNepali": "पनीर"
+  },
+  {
+    "_id": "6b1d8f7ebea9bb43d5235795",
+    "ampisId": "601.2",
+    "category": "Dairy",
+    "nameNepali": "भैसीको दुध"
+  },
+  {
+    "_id": "6b1d8f7ebea9bb43d5235799",
+    "ampisId": "605",
+    "category": "Dairy",
+    "nameNepali": "मखन"
+  },
+  {
+    "_id": "6b1d8f7dbea9bb43d523578f",
+    "ampisId": "402.3",
+    "category": "Fish",
+    "nameNepali": "ताजा माछा (छडी)"
+  },
+  {
+    "_id": "6b1d8f7dbea9bb43d523578e",
+    "ampisId": "402.2",
+    "category": "Fish",
+    "nameNepali": "ताजा माछा (बचुवा)"
+  },
+  {
+    "_id": "6b1d8f7dbea9bb43d523578d",
+    "ampisId": "402.1",
+    "category": "Fish",
+    "nameNepali": "ताजा माछा (रहु)"
+  },
+  {
+    "_id": "6b1d8f7dbea9bb43d523578c",
+    "ampisId": "401",
+    "category": "Fish",
+    "nameNepali": "सुकेको माछा"
+  },
+  {
+    "_id": "6b1d8f7bbea9bb43d523575b",
+    "ampisId": "206.2",
+    "category": "Fruits",
+    "nameNepali": "अंगुर (कालो)"
+  },
+  {
+    "_id": "6b1d8f7bbea9bb43d523575a",
+    "ampisId": "206.1",
+    "category": "Fruits",
+    "nameNepali": "अंगुर (हरियो)"
+  },
+  {
+    "_id": "6b1d8f7bbea9bb43d5235754",
+    "ampisId": "204",
+    "category": "Fruits",
+    "nameNepali": "अनार"
+  },
+  {
+    "_id": "6b1d8f7dbea9bb43d5235778",
+    "ampisId": "228",
+    "category": "Fruits",
+    "nameNepali": "अमला"
+  },
+  {
+    "_id": "6b1d8f7cbea9bb43d523576d",
+    "ampisId": "218",
+    "category": "Fruits",
+    "nameNepali": "अम्बा"
+  },
+  {
+    "_id": "6b1d8f7bbea9bb43d5235758",
+    "ampisId": "205.4",
+    "category": "Fruits",
+    "nameNepali": "आँप (कलकत्ते)"
+  },
+  {
+    "_id": "6b1d8f7bbea9bb43d5235757",
+    "ampisId": "205.3",
+    "category": "Fruits",
+    "nameNepali": "आँप (चौसा)"
+  },
+  {
+    "_id": "6b1d8f7bbea9bb43d5235756",
+    "ampisId": "205.2",
+    "category": "Fruits",
+    "nameNepali": "आँप (दसहरी)"
+  },
+  {
+    "_id": "6b1d8f7bbea9bb43d5235759",
+    "ampisId": "205.5",
+    "category": "Fruits",
+    "nameNepali": "आँप (बम्बे)"
+  },
+  {
+    "_id": "6b1d8f7bbea9bb43d5235755",
+    "ampisId": "205.1",
+    "category": "Fruits",
+    "nameNepali": "आँप (मालदह)"
+  },
+  {
+    "_id": "6b1d8f7cbea9bb43d5235772",
+    "ampisId": "222",
+    "category": "Fruits",
+    "nameNepali": "उखु"
+  },
+  {
+    "_id": "6b1d8f7cbea9bb43d5235777",
+    "ampisId": "227",
+    "category": "Fruits",
+    "nameNepali": "एभोकाडो"
+  },
+  {
+    "_id": "6b1d8f7cbea9bb43d5235765",
+    "ampisId": "212.3",
+    "category": "Fruits",
+    "nameNepali": "काँक्रा (लोकल क्रस)"
+  },
+  {
+    "_id": "6b1d8f7cbea9bb43d5235763",
+    "ampisId": "212.1",
+    "category": "Fruits",
+    "nameNepali": "काँक्रा (लोकल)"
+  },
+  {
+    "_id": "6b1d8f7cbea9bb43d5235764",
+    "ampisId": "212.2",
+    "category": "Fruits",
+    "nameNepali": "काँक्रा (हाइब्रिड)"
+  },
+  {
+    "_id": "6b1d8f7cbea9bb43d5235773",
+    "ampisId": "223",
+    "category": "Fruits",
+    "nameNepali": "किनु"
+  },
+  {
+    "_id": "6b1d8f7cbea9bb43d5235775",
+    "ampisId": "225",
+    "category": "Fruits",
+    "nameNepali": "किवि"
+  },
+  {
+    "_id": "6b1d8f7bbea9bb43d5235750",
+    "ampisId": "202.1",
+    "category": "Fruits",
+    "nameNepali": "केरा (नेपाली)"
+  },
+  {
+    "_id": "6b1d8f7bbea9bb43d5235753",
+    "ampisId": "202.4",
+    "category": "Fruits",
+    "nameNepali": "केरा (भारतीय)"
+  },
+  {
+    "_id": "6b1d8f7bbea9bb43d5235751",
+    "ampisId": "202.2",
+    "category": "Fruits",
+    "nameNepali": "केरा (मालभोग)"
+  },
+  {
+    "_id": "6b1d8f7bbea9bb43d5235752",
+    "ampisId": "202.3",
+    "category": "Fruits",
+    "nameNepali": "केरा (हरियो)"
+  },
+  {
+    "_id": "6b1d8f7cbea9bb43d5235771",
+    "ampisId": "221",
+    "category": "Fruits",
+    "nameNepali": "खर्बुजा"
+  },
+  {
+    "_id": "6b1d8f7cbea9bb43d5235768",
+    "ampisId": "215",
+    "category": "Fruits",
+    "nameNepali": "चाक्सी"
+  },
+  {
+    "_id": "6b1d8f7bbea9bb43d523574a",
+    "ampisId": "148",
+    "category": "Fruits",
+    "nameNepali": "चुकन्दर"
+  },
+  {
+    "_id": "6b1d8f7cbea9bb43d5235761",
+    "ampisId": "210",
+    "category": "Fruits",
+    "nameNepali": "जुनार"
+  },
+  {
+    "_id": "6b1d8f7dbea9bb43d523577b",
+    "ampisId": "230.1",
+    "category": "Fruits",
+    "nameNepali": "ड्रागन फ्रुट (नेपाली)"
+  },
+  {
+    "_id": "6b1d8f7dbea9bb43d523577c",
+    "ampisId": "230.2",
+    "category": "Fruits",
+    "nameNepali": "ड्रागन फ्रुट (भारतीय)"
+  },
+  {
+    "_id": "6b1d8f7bbea9bb43d523575f",
+    "ampisId": "208.2",
+    "category": "Fruits",
+    "nameNepali": "तर्बुजा (पाटे)"
+  },
+  {
+    "_id": "6b1d8f7bbea9bb43d523575e",
+    "ampisId": "208.1",
+    "category": "Fruits",
+    "nameNepali": "तर्बुजा (हरियो)"
+  },
+  {
+    "_id": "6b1d8f7dbea9bb43d5235779",
+    "ampisId": "229.1",
+    "category": "Fruits",
+    "nameNepali": "नरिवल (काँचो)"
+  },
+  {
+    "_id": "6b1d8f7dbea9bb43d523577a",
+    "ampisId": "229.2",
+    "category": "Fruits",
+    "nameNepali": "नरिवल (हरियो)"
+  },
+  {
+    "_id": "6b1d8f7cbea9bb43d523576a",
+    "ampisId": "216.2",
+    "category": "Fruits",
+    "nameNepali": "नास्पाती (चाईनिज)"
+  },
+  {
+    "_id": "6b1d8f7cbea9bb43d5235769",
+    "ampisId": "216.1",
+    "category": "Fruits",
+    "nameNepali": "नास्पाती (लोकल)"
+  },
+  {
+    "_id": "6b1d8f7cbea9bb43d5235767",
+    "ampisId": "214",
+    "category": "Fruits",
+    "nameNepali": "निबुवा"
+  },
+  {
+    "_id": "6b1d8f7dbea9bb43d523577d",
+    "ampisId": "231.1",
+    "category": "Fruits",
+    "nameNepali": "बयर (नेपाली)"
+  },
+  {
+    "_id": "6b1d8f7dbea9bb43d523577e",
+    "ampisId": "231.2",
+    "category": "Fruits",
+    "nameNepali": "बयर (भारतीय)"
+  },
+  {
+    "_id": "6b1d8f7cbea9bb43d5235762",
+    "ampisId": "211",
+    "category": "Fruits",
+    "nameNepali": "भुँईकटहर"
+  },
+  {
+    "_id": "6b1d8f7cbea9bb43d523576b",
+    "ampisId": "217.1",
+    "category": "Fruits",
+    "nameNepali": "मेवा (नेपाली)"
+  },
+  {
+    "_id": "6b1d8f7cbea9bb43d523576c",
+    "ampisId": "217.2",
+    "category": "Fruits",
+    "nameNepali": "मेवा (भारतीय)"
+  },
+  {
+    "_id": "6b1d8f7cbea9bb43d5235760",
+    "ampisId": "209",
+    "category": "Fruits",
+    "nameNepali": "मौसम"
+  },
+  {
+    "_id": "6b1d8f7cbea9bb43d5235766",
+    "ampisId": "213",
+    "category": "Fruits",
+    "nameNepali": "रुख कटहर"
+  },
+  {
+    "_id": "6b1d8f7cbea9bb43d523576e",
+    "ampisId": "219",
+    "category": "Fruits",
+    "nameNepali": "लप्सी"
+  },
+  {
+    "_id": "6b1d8f7cbea9bb43d5235770",
+    "ampisId": "220.2",
+    "category": "Fruits",
+    "nameNepali": "लिच्ची (भारतीय)"
+  },
+  {
+    "_id": "6b1d8f7cbea9bb43d523576f",
+    "ampisId": "220.1",
+    "category": "Fruits",
+    "nameNepali": "लिच्ची (लोकल)"
+  },
+  {
+    "_id": "6b1d8f7cbea9bb43d5235776",
+    "ampisId": "226",
+    "category": "Fruits",
+    "nameNepali": "शरीफा"
+  },
+  {
+    "_id": "6b1d8f7bbea9bb43d523575c",
+    "ampisId": "207.1",
+    "category": "Fruits",
+    "nameNepali": "सुन्तला (नेपाली)"
+  },
+  {
+    "_id": "6b1d8f7bbea9bb43d523575d",
+    "ampisId": "207.2",
+    "category": "Fruits",
+    "nameNepali": "सुन्तला (भारतीय)"
+  },
+  {
+    "_id": "6b1d8f7cbea9bb43d5235774",
+    "ampisId": "224",
+    "category": "Fruits",
+    "nameNepali": "स्ट्रबेरी"
+  },
+  {
+    "_id": "6b1d8f7bbea9bb43d523574f",
+    "ampisId": "201.5",
+    "category": "Fruits",
+    "nameNepali": "स्याउ (चकलेटी)"
+  },
+  {
+    "_id": "6b1d8f7bbea9bb43d523574e",
+    "ampisId": "201.4",
+    "category": "Fruits",
+    "nameNepali": "स्याउ (जुम्ला)"
+  },
+  {
+    "_id": "6b1d8f7bbea9bb43d523574b",
+    "ampisId": "201.1",
+    "category": "Fruits",
+    "nameNepali": "स्याउ (झोले)"
+  },
+  {
+    "_id": "6b1d8f7bbea9bb43d523574c",
+    "ampisId": "201.2",
+    "category": "Fruits",
+    "nameNepali": "स्याउ (फूजी)"
+  },
+  {
+    "_id": "6b1d8f7bbea9bb43d523574d",
+    "ampisId": "201.3",
+    "category": "Fruits",
+    "nameNepali": "स्याउ (मुस्ताङ्ग)"
+  },
+  {
+    "_id": "6b1d8f7abea9bb43d523573f",
+    "ampisId": "150",
+    "category": "Leafy Vegetables",
+    "nameNepali": "कोइरालो"
+  },
+  {
+    "_id": "6b1d8f7abea9bb43d523573b",
+    "ampisId": "138",
+    "category": "Leafy Vegetables",
+    "nameNepali": "चम्सुरको साग"
+  },
+  {
+    "_id": "6b1d8f7abea9bb43d5235740",
+    "ampisId": "152",
+    "category": "Leafy Vegetables",
+    "nameNepali": "जिरीको साग"
+  },
+  {
+    "_id": "6b1d8f7abea9bb43d523573c",
+    "ampisId": "139",
+    "category": "Leafy Vegetables",
+    "nameNepali": "तोरीको साग"
+  },
+  {
+    "_id": "6b1d8f7abea9bb43d523573e",
+    "ampisId": "146",
+    "category": "Leafy Vegetables",
+    "nameNepali": "न्यूरो"
+  },
+  {
+    "_id": "6b1d8f7abea9bb43d5235742",
+    "ampisId": "155",
+    "category": "Leafy Vegetables",
+    "nameNepali": "पार्सले"
+  },
+  {
+    "_id": "6b1d8f7abea9bb43d523573a",
+    "ampisId": "137",
+    "category": "Leafy Vegetables",
+    "nameNepali": "पालुंगो साग"
+  },
+  {
+    "_id": "6b1d8f7abea9bb43d5235744",
+    "ampisId": "157",
+    "category": "Leafy Vegetables",
+    "nameNepali": "पुदिना"
+  },
+  {
+    "_id": "6b1d8f7abea9bb43d523573d",
+    "ampisId": "140",
+    "category": "Leafy Vegetables",
+    "nameNepali": "मेथीको साग"
+  },
+  {
+    "_id": "6b1d8f7abea9bb43d5235739",
+    "ampisId": "136",
+    "category": "Leafy Vegetables",
+    "nameNepali": "रायो साग"
+  },
+  {
+    "_id": "6b1d8f7abea9bb43d5235741",
+    "ampisId": "154",
+    "category": "Leafy Vegetables",
+    "nameNepali": "सेलरी"
+  },
+  {
+    "_id": "6b1d8f7abea9bb43d5235743",
+    "ampisId": "156",
+    "category": "Leafy Vegetables",
+    "nameNepali": "सौफको साग"
+  },
+  {
+    "_id": "6b1d8f7abea9bb43d5235745",
+    "ampisId": "307",
+    "category": "Leafy Vegetables",
+    "nameNepali": "हरियो धनिया"
+  },
+  {
+    "_id": "6b1d8f7ebea9bb43d5235790",
+    "ampisId": "501.1",
+    "category": "Meat",
+    "nameNepali": "कुखुराको मासु (बोईलर)"
+  },
+  {
+    "_id": "6b1d8f7ebea9bb43d5235791",
+    "ampisId": "501.2",
+    "category": "Meat",
+    "nameNepali": "कुखुराको मासु (लोकल)"
+  },
+  {
+    "_id": "6b1d8f7ebea9bb43d5235792",
+    "ampisId": "502",
+    "category": "Meat",
+    "nameNepali": "खसीको मासु"
+  },
+  {
+    "_id": "6b1d8f7ebea9bb43d5235793",
+    "ampisId": "503",
+    "category": "Meat",
+    "nameNepali": "बंगुरको मासु"
+  },
+  {
+    "_id": "6b1d8f7abea9bb43d5235746",
+    "ampisId": "144.1",
+    "category": "Mushrooms",
+    "nameNepali": "च्याउ (कन्ये)"
+  },
+  {
+    "_id": "6b1d8f7abea9bb43d5235747",
+    "ampisId": "144.2",
+    "category": "Mushrooms",
+    "nameNepali": "च्याउ (डल्ले)"
+  },
+  {
+    "_id": "6b1d8f7abea9bb43d5235748",
+    "ampisId": "144.3",
+    "category": "Mushrooms",
+    "nameNepali": "राजा च्याउ"
+  },
+  {
+    "_id": "6b1d8f7bbea9bb43d5235749",
+    "ampisId": "144.4",
+    "category": "Mushrooms",
+    "nameNepali": "सिताके च्याउ"
+  },
+  {
+    "_id": "6b1d8f7abea9bb43d5235735",
+    "ampisId": "119.3",
+    "category": "Pulses",
+    "nameNepali": "घिउ सिमी (राजमा)"
+  },
+  {
+    "_id": "6b1d8f7abea9bb43d5235733",
+    "ampisId": "119.1",
+    "category": "Pulses",
+    "nameNepali": "घिउ सिमी (लोकल)"
+  },
+  {
+    "_id": "6b1d8f7abea9bb43d5235734",
+    "ampisId": "119.2",
+    "category": "Pulses",
+    "nameNepali": "घिउ सिमी (हाइब्रिड)"
+  },
+  {
+    "_id": "6b1d8f7abea9bb43d5235736",
+    "ampisId": "120",
+    "category": "Pulses",
+    "nameNepali": "टाटे सिमी"
+  },
+  {
+    "_id": "6b1d8f7abea9bb43d5235738",
+    "ampisId": "142",
+    "category": "Pulses",
+    "nameNepali": "बकुला"
+  },
+  {
+    "_id": "6b1d8f79bea9bb43d523572f",
+    "ampisId": "117.1",
+    "category": "Pulses",
+    "nameNepali": "बोडी (तने)"
+  },
+  {
+    "_id": "6b1d8f7abea9bb43d5235731",
+    "ampisId": "117.3",
+    "category": "Pulses",
+    "nameNepali": "बोडी (रातो)"
+  },
+  {
+    "_id": "6b1d8f7abea9bb43d5235737",
+    "ampisId": "121",
+    "category": "Pulses",
+    "nameNepali": "भटमास"
+  },
+  {
+    "_id": "6b1d8f79bea9bb43d5235730",
+    "ampisId": "117.2",
+    "category": "Pulses",
+    "nameNepali": "मकै बोडी"
+  },
+  {
+    "_id": "6b1d8f7abea9bb43d5235732",
+    "ampisId": "118",
+    "category": "Pulses",
+    "nameNepali": "मटरकोशा"
+  },
+  {
+    "_id": "6b1d8f7dbea9bb43d523577f",
+    "ampisId": "301",
+    "category": "Spices",
+    "nameNepali": "अदुवा"
+  },
+  {
+    "_id": "6b1d8f7dbea9bb43d523578a",
+    "ampisId": "314",
+    "category": "Spices",
+    "nameNepali": "अलैँची"
+  },
+  {
+    "_id": "6b1d8f7dbea9bb43d5235781",
+    "ampisId": "303.2",
+    "category": "Spices",
+    "nameNepali": "खुर्सानी हरियो (बुलेट)"
+  },
+  {
+    "_id": "6b1d8f7dbea9bb43d5235782",
+    "ampisId": "303.3",
+    "category": "Spices",
+    "nameNepali": "खुर्सानी हरियो (माछे)"
+  },
+  {
+    "_id": "6b1d8f7dbea9bb43d523578b",
+    "ampisId": "315",
+    "category": "Spices",
+    "nameNepali": "जिरा"
+  },
+  {
+    "_id": "6b1d8f7dbea9bb43d5235783",
+    "ampisId": "304",
+    "category": "Spices",
+    "nameNepali": "भेडे खुर्सानी"
+  },
+  {
+    "_id": "6b1d8f7dbea9bb43d5235788",
+    "ampisId": "312",
+    "category": "Spices",
+    "nameNepali": "मरिच"
+  },
+  {
+    "_id": "6b1d8f7dbea9bb43d5235789",
+    "ampisId": "313",
+    "category": "Spices",
+    "nameNepali": "सुकमेल"
+  },
+  {
+    "_id": "6b1d8f7dbea9bb43d5235780",
+    "ampisId": "302",
+    "category": "Spices",
+    "nameNepali": "सुकेको खुर्सानी"
+  },
+  {
+    "_id": "6b1d8f7dbea9bb43d5235785",
+    "ampisId": "308.1",
+    "category": "Spices",
+    "nameNepali": "सुकेको लसुन (चाईनिज)"
+  },
+  {
+    "_id": "6b1d8f7dbea9bb43d5235786",
+    "ampisId": "308.2",
+    "category": "Spices",
+    "nameNepali": "सुकेको लसुन (नेपाली)"
+  },
+  {
+    "_id": "6b1d8f7dbea9bb43d5235787",
+    "ampisId": "308.3",
+    "category": "Spices",
+    "nameNepali": "सुकेको लसुन (भारतीय)"
+  },
+  {
+    "_id": "6b1d8f7dbea9bb43d5235784",
+    "ampisId": "306",
+    "category": "Spices",
+    "nameNepali": "हरियो लसुन"
+  },
+  {
+    "_id": "6b1d8f79bea9bb43d523572a",
+    "ampisId": "104.4",
+    "category": "Tubers",
+    "nameNepali": "आलु रातो (भारतीय)"
+  },
+  {
+    "_id": "6b1d8f79bea9bb43d5235729",
+    "ampisId": "104.3",
+    "category": "Tubers",
+    "nameNepali": "आलु रातो (मुढे)"
+  },
+  {
+    "_id": "6b1d8f79bea9bb43d523572b",
+    "ampisId": "105",
+    "category": "Tubers",
+    "nameNepali": "आलु सेतो"
+  },
+  {
+    "_id": "6b1d8f79bea9bb43d523572e",
+    "ampisId": "143",
+    "category": "Tubers",
+    "nameNepali": "तरुल"
+  },
+  {
+    "_id": "6b1d8f79bea9bb43d523572d",
+    "ampisId": "134",
+    "category": "Tubers",
+    "nameNepali": "पिंडालु"
+  },
+  {
+    "_id": "6b1d8f79bea9bb43d5235728",
+    "ampisId": "104.2",
+    "category": "Tubers",
+    "nameNepali": "रातो आलु (गोलो)"
+  },
+  {
+    "_id": "6b1d8f79bea9bb43d5235727",
+    "ampisId": "104.1",
+    "category": "Tubers",
+    "nameNepali": "रातो आलु (लाम्चो)"
+  },
+  {
+    "_id": "6b1d8f79bea9bb43d523572c",
+    "ampisId": "132",
+    "category": "Tubers",
+    "nameNepali": "सखरखण्ड"
+  },
+  {
+    "_id": "6b1d8f79bea9bb43d523571d",
+    "ampisId": "160",
+    "category": "Vegetables",
+    "nameNepali": "इमली"
+  },
+  {
+    "_id": "6b1d8f78bea9bb43d5235701",
+    "ampisId": "111",
+    "category": "Vegetables",
+    "nameNepali": "काउली (तराई)"
+  },
+  {
+    "_id": "6b1d8f77bea9bb43d52356ff",
+    "ampisId": "110.1",
+    "category": "Vegetables",
+    "nameNepali": "काउली (स्थानीय)"
+  },
+  {
+    "_id": "6b1d8f77bea9bb43d5235700",
+    "ampisId": "110.2",
+    "category": "Vegetables",
+    "nameNepali": "काउली स्थानीय (ज्यापू)"
+  },
+  {
+    "_id": "6b1d8f79bea9bb43d5235722",
+    "ampisId": "203",
+    "category": "Vegetables",
+    "nameNepali": "कागती"
+  },
+  {
+    "_id": "6b1d8f78bea9bb43d5235716",
+    "ampisId": "145",
+    "category": "Vegetables",
+    "nameNepali": "कुरीलो"
+  },
+  {
+    "_id": "6b1d8f79bea9bb43d5235724",
+    "ampisId": "303.4",
+    "category": "Vegetables",
+    "nameNepali": "खुर्सानी हरियो (अकबरे)"
+  },
+  {
+    "_id": "6b1d8f79bea9bb43d5235723",
+    "ampisId": "303.1",
+    "category": "Vegetables",
+    "nameNepali": "खुर्सानी हरियो (लाम्चो)"
+  },
+  {
+    "_id": "6b1d8f77bea9bb43d52356fa",
+    "ampisId": "107.2",
+    "category": "Vegetables",
+    "nameNepali": "गाँजर (तराई)"
+  },
+  {
+    "_id": "6b1d8f77bea9bb43d52356fb",
+    "ampisId": "107.3",
+    "category": "Vegetables",
+    "nameNepali": "गाँजर (नेपाली)"
+  },
+  {
+    "_id": "6b1d8f77bea9bb43d52356f9",
+    "ampisId": "107.1",
+    "category": "Vegetables",
+    "nameNepali": "गाँजर (लोकल)"
+  },
+  {
+    "_id": "6b1d8f79bea9bb43d523571b",
+    "ampisId": "158",
+    "category": "Vegetables",
+    "nameNepali": "गान्टे मूला"
+  },
+  {
+    "_id": "6b1d8f79bea9bb43d5235720",
+    "ampisId": "163",
+    "category": "Vegetables",
+    "nameNepali": "गुन्द्रुक"
+  },
+  {
+    "_id": "6b1d8f77bea9bb43d52356f0",
+    "ampisId": "101.1",
+    "category": "Vegetables",
+    "nameNepali": "गोलभेंडा ठुलो (नेपाली)"
+  },
+  {
+    "_id": "6b1d8f77bea9bb43d52356f1",
+    "ampisId": "101.2",
+    "category": "Vegetables",
+    "nameNepali": "गोलभेंडा ठुलो (भारतीय)"
+  },
+  {
+    "_id": "6b1d8f77bea9bb43d52356f3",
+    "ampisId": "102.2",
+    "category": "Vegetables",
+    "nameNepali": "गोलभेंडा सानो (टनेल)"
+  },
+  {
+    "_id": "6b1d8f77bea9bb43d52356f5",
+    "ampisId": "102.4",
+    "category": "Vegetables",
+    "nameNepali": "गोलभेंडा सानो (तराई)"
+  },
+  {
+    "_id": "6b1d8f77bea9bb43d52356f4",
+    "ampisId": "102.3",
+    "category": "Vegetables",
+    "nameNepali": "गोलभेंडा सानो (भारतीय)"
+  },
+  {
+    "_id": "6b1d8f77bea9bb43d52356f2",
+    "ampisId": "102.1",
+    "category": "Vegetables",
+    "nameNepali": "गोलभेंडा सानो (लोकल)"
+  },
+  {
+    "_id": "6b1d8f79bea9bb43d523571a",
+    "ampisId": "153",
+    "category": "Vegetables",
+    "nameNepali": "ग्याठ कोबी"
+  },
+  {
+    "_id": "6b1d8f78bea9bb43d523570c",
+    "ampisId": "126",
+    "category": "Vegetables",
+    "nameNepali": "घिरौंला"
+  },
+  {
+    "_id": "6b1d8f78bea9bb43d523570b",
+    "ampisId": "125",
+    "category": "Vegetables",
+    "nameNepali": "चिचिण्डा"
+  },
+  {
+    "_id": "6b1d8f78bea9bb43d523570d",
+    "ampisId": "127",
+    "category": "Vegetables",
+    "nameNepali": "झिगूनी"
+  },
+  {
+    "_id": "6b1d8f79bea9bb43d523571e",
+    "ampisId": "161",
+    "category": "Vegetables",
+    "nameNepali": "तामा"
+  },
+  {
+    "_id": "6b1d8f78bea9bb43d5235707",
+    "ampisId": "122",
+    "category": "Vegetables",
+    "nameNepali": "तितो करेला"
+  },
+  {
+    "_id": "6b1d8f79bea9bb43d523571f",
+    "ampisId": "162",
+    "category": "Vegetables",
+    "nameNepali": "तोफु"
+  },
+  {
+    "_id": "6b1d8f78bea9bb43d523570a",
+    "ampisId": "124.2",
+    "category": "Vegetables",
+    "nameNepali": "परवर (तराई)"
+  },
+  {
+    "_id": "6b1d8f78bea9bb43d5235709",
+    "ampisId": "124.1",
+    "category": "Vegetables",
+    "nameNepali": "परवर (लोकल)"
+  },
+  {
+    "_id": "6b1d8f77bea9bb43d52356f7",
+    "ampisId": "106.2",
+    "category": "Vegetables",
+    "nameNepali": "प्याज सुकेको (चाईनिज)"
+  },
+  {
+    "_id": "6b1d8f77bea9bb43d52356f8",
+    "ampisId": "106.3",
+    "category": "Vegetables",
+    "nameNepali": "प्याज सुकेको (नेपाली)"
+  },
+  {
+    "_id": "6b1d8f77bea9bb43d52356f6",
+    "ampisId": "106.1",
+    "category": "Vegetables",
+    "nameNepali": "प्याज सुकेको (भारतीय)"
+  },
+  {
+    "_id": "6b1d8f78bea9bb43d5235715",
+    "ampisId": "141",
+    "category": "Vegetables",
+    "nameNepali": "प्याज हरियो"
+  },
+  {
+    "_id": "6b1d8f78bea9bb43d523570e",
+    "ampisId": "128",
+    "category": "Vegetables",
+    "nameNepali": "फर्सी पाकेको"
+  },
+  {
+    "_id": "6b1d8f78bea9bb43d5235710",
+    "ampisId": "129.2",
+    "category": "Vegetables",
+    "nameNepali": "फर्सी हरियो (डल्लो)"
+  },
+  {
+    "_id": "6b1d8f78bea9bb43d523570f",
+    "ampisId": "129.1",
+    "category": "Vegetables",
+    "nameNepali": "फर्सी हरियो (लाम्चो)"
+  },
+  {
+    "_id": "6b1d8f77bea9bb43d52356fd",
+    "ampisId": "108.2",
+    "category": "Vegetables",
+    "nameNepali": "बन्दा (तराई)"
+  },
+  {
+    "_id": "6b1d8f77bea9bb43d52356fe",
+    "ampisId": "108.3",
+    "category": "Vegetables",
+    "nameNepali": "बन्दा (नरिवल)"
+  },
+  {
+    "_id": "6b1d8f77bea9bb43d52356fc",
+    "ampisId": "108.1",
+    "category": "Vegetables",
+    "nameNepali": "बन्दा (लोकल)"
+  },
+  {
+    "_id": "6b1d8f79bea9bb43d5235719",
+    "ampisId": "151",
+    "category": "Vegetables",
+    "nameNepali": "बन्दा रातो"
+  },
+  {
+    "_id": "6b1d8f78bea9bb43d5235713",
+    "ampisId": "133",
+    "category": "Vegetables",
+    "nameNepali": "बरेला"
+  },
+  {
+    "_id": "6b1d8f78bea9bb43d5235717",
+    "ampisId": "147",
+    "category": "Vegetables",
+    "nameNepali": "ब्रोकाउली"
+  },
+  {
+    "_id": "6b1d8f78bea9bb43d5235706",
+    "ampisId": "116",
+    "category": "Vegetables",
+    "nameNepali": "भन्टा डल्लो"
+  },
+  {
+    "_id": "6b1d8f78bea9bb43d5235705",
+    "ampisId": "115",
+    "category": "Vegetables",
+    "nameNepali": "भन्टा लाम्चो"
+  },
+  {
+    "_id": "6b1d8f78bea9bb43d5235712",
+    "ampisId": "131",
+    "category": "Vegetables",
+    "nameNepali": "भिण्डी"
+  },
+  {
+    "_id": "6b1d8f78bea9bb43d5235702",
+    "ampisId": "113",
+    "category": "Vegetables",
+    "nameNepali": "मूला रातो"
+  },
+  {
+    "_id": "6b1d8f78bea9bb43d5235703",
+    "ampisId": "114.1",
+    "category": "Vegetables",
+    "nameNepali": "मूला सेतो (लोकल)"
+  },
+  {
+    "_id": "6b1d8f78bea9bb43d5235704",
+    "ampisId": "114.2",
+    "category": "Vegetables",
+    "nameNepali": "मूला सेतो (हाइब्रिड)"
+  },
+  {
+    "_id": "6b1d8f79bea9bb43d5235721",
+    "ampisId": "164",
+    "category": "Vegetables",
+    "nameNepali": "रुख टमाटर"
+  },
+  {
+    "_id": "6b1d8f78bea9bb43d5235708",
+    "ampisId": "123",
+    "category": "Vegetables",
+    "nameNepali": "लौका"
+  },
+  {
+    "_id": "6b1d8f78bea9bb43d5235718",
+    "ampisId": "149",
+    "category": "Vegetables",
+    "nameNepali": "सजिवन"
+  },
+  {
+    "_id": "6b1d8f78bea9bb43d5235711",
+    "ampisId": "130",
+    "category": "Vegetables",
+    "nameNepali": "सलगम"
+  },
+  {
+    "_id": "6b1d8f79bea9bb43d5235725",
+    "ampisId": "310",
+    "category": "Vegetables",
+    "nameNepali": "सुकेको छ्यापी"
+  },
+  {
+    "_id": "6b1d8f78bea9bb43d5235714",
+    "ampisId": "135",
+    "category": "Vegetables",
+    "nameNepali": "स्कूस"
+  },
+  {
+    "_id": "6b1d8f79bea9bb43d5235726",
+    "ampisId": "311",
+    "category": "Vegetables",
+    "nameNepali": "हरियो छ्यापी"
+  },
+  {
+    "_id": "6b1d8f79bea9bb43d523571c",
+    "ampisId": "159.1",
+    "category": "Vegetables",
+    "nameNepali": "हरियो मकै"
+  }
+]

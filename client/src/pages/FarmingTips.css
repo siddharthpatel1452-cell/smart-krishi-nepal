@@ -1,0 +1,607 @@
+
+.farming-page {
+  min-height: 100vh;
+  background: #f5f8f2;
+  color: #294b35;
+  font-family: Arial, sans-serif;
+}
+
+.farming-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 7%;
+  background: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.farming-logo {
+  color: #237442;
+  font-size: 23px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.back-link {
+  color: #237442;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.farming-hero {
+  text-align: center;
+  padding: 65px 20px 45px;
+  background: linear-gradient(135deg, #e4f1df, #f5f8ed);
+}
+
+.farming-hero span {
+  color: #34804b;
+  font-weight: bold;
+  letter-spacing: 2px;
+  font-size: 13px;
+}
+
+.farming-hero h1 {
+  color: #245b36;
+  font-size: 38px;
+  margin: 18px 0;
+}
+
+.farming-hero p {
+  color: #637467;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.farming-main {
+  max-width: 1150px;
+  margin: auto;
+  padding: 35px 20px;
+}
+
+.farming-controls {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.farming-controls input {
+  flex: 1;
+  min-width: 220px;
+  padding: 14px 18px;
+  border: 1px solid #d7e2d5;
+  border-radius: 10px;
+  background: white;
+  color: #294b35;
+  font-size: 15px;
+  outline: none;
+}
+
+.farming-controls input:focus {
+  border-color: #398650;
+}
+
+.language-switch {
+  display: flex;
+  gap: 8px;
+}
+
+.language-switch button,
+.category-list button {
+  border: 1px solid #d7e2d5;
+  background: white;
+  color: #42634a;
+  padding: 11px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.language-switch button.active,
+.category-list button.selected {
+  background: #267a43;
+  color: white;
+  border-color: #267a43;
+}
+
+.category-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 25px 0;
+}
+
+.tips-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.tip-card {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 5px 18px rgba(30, 75, 40, 0.07);
+  border: 1px solid #edf1e9;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.tip-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(30, 75, 40, 0.12);
+}
+
+.tip-icon {
+  font-size: 34px;
+  margin-bottom: 15px;
+}
+
+.tip-category {
+  color: #39834d;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.tip-card h2 {
+  color: #285b36;
+  font-size: 20px;
+  line-height: 1.4;
+  margin: 12px 0;
+}
+
+.tip-card p {
+  color: #657268;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.tip-footer {
+  display: block;
+  margin-top: 20px;
+  padding-top: 14px;
+  border-top: 1px solid #edf1e9;
+  color: #829184;
+  font-size: 12px;
+}
+
+.no-tips {
+  text-align: center;
+  padding: 40px;
+  color: #657268;
+}
+
+.farming-note {
+  margin-top: 35px;
+  padding: 16px;
+  background: #e8f1e4;
+  border-radius: 10px;
+  color: #536c56;
+  line-height: 1.6;
+  font-size: 13px;
+}
+
+@media (max-width: 850px) {
+  .tips-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  .tips-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .farming-hero h1 {
+    font-size: 29px;
+  }
+
+  .farming-nav {
+    padding: 15px 5%;
+  }
+
+  .language-switch {
+    width: 100%;
+  }
+
+  .language-switch button {
+    flex: 1;
+  }
+}
+
+/* Seasonal Farming Guide */
+
+.seasonal-section {
+  margin-bottom: 45px;
+}
+
+.seasonal-heading {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.seasonal-heading span {
+  color: #39834d;
+  font-weight: bold;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+}
+
+.seasonal-heading h2 {
+  color: #285b36;
+  font-size: 27px;
+  margin: 12px 0;
+}
+
+.seasonal-heading p {
+  color: #657268;
+  line-height: 1.6;
+}
+
+.season-selector {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.season-selector button {
+  padding: 12px 18px;
+  border: 1px solid #d7e2d5;
+  border-radius: 10px;
+  background: white;
+  color: #42634a;
+  cursor: pointer;
+}
+
+.season-selector button.active-season {
+  background: #267a43;
+  color: white;
+  border-color: #267a43;
+}
+
+.season-detail {
+  display: flex;
+  align-items: flex-start;
+  gap: 22px;
+  padding: 28px;
+  background: white;
+  border: 1px solid #e4ebdf;
+  border-radius: 14px;
+  box-shadow: 0 5px 18px rgba(30, 75, 40, 0.06);
+}
+
+.season-detail-icon {
+  font-size: 48px;
+}
+
+.season-detail-content {
+  flex: 1;
+}
+
+.season-detail h3 {
+  color: #285b36;
+  font-size: 23px;
+  margin: 0 0 18px;
+}
+
+.season-detail h4 {
+  color: #39834d;
+  margin: 15px 0 6px;
+}
+
+.season-detail p {
+  color: #657268;
+  line-height: 1.7;
+}
+
+@media (max-width: 550px) {
+  .season-detail {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .seasonal-heading h2 {
+    font-size: 23px;
+  }
+}
+/* Province selector */
+.province-section {
+  margin-bottom: 40px;
+}
+
+.province-section h2 {
+  color: #285b36;
+  margin-bottom: 10px;
+}
+
+.province-section > p {
+  color: #647568;
+  margin-bottom: 18px;
+}
+
+.province-selector {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.province-selector button {
+  border: 1px solid #cbdccf;
+  background: #ffffff;
+  color: #285b36;
+  padding: 10px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.province-selector button:hover {
+  background: #edf5ee;
+}
+
+.province-selector button.active-province {
+  background: #285b36;
+  color: #ffffff;
+  border-color: #285b36;
+}
+
+.province-detail {
+  background: #edf5ee;
+  border: 1px solid #d5e5d8;
+  border-radius: 14px;
+  padding: 20px;
+}
+
+.province-detail h3 {
+  color: #285b36;
+  margin-bottom: 12px;
+}
+
+.province-detail p {
+  color: #465b4b;
+  line-height: 1.7;
+  margin-bottom: 8px;
+}
+
+/* District Selector */
+.district-section {
+  margin-bottom: 40px;
+}
+
+.district-section h2 {
+  color: #285b36;
+  margin-bottom: 10px;
+}
+
+.district-section > p {
+  color: #647568;
+  margin-bottom: 18px;
+}
+
+.district-selector {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.district-selector button {
+  border: 1px solid #cbdccf;
+  background: #ffffff;
+  color: #285b36;
+  padding: 10px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.district-selector button:hover {
+  background: #edf5ee;
+}
+
+.district-selector button.active-district {
+  background: #285b36;
+  color: #ffffff;
+  border-color: #285b36;
+}
+
+.district-detail {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: #edf5ee;
+  border: 1px solid #d5e5d8;
+  border-radius: 14px;
+  padding: 18px;
+}
+
+.district-detail > span {
+  font-size: 28px;
+}
+
+.district-detail h3 {
+  color: #285b36;
+  margin-bottom: 5px;
+}
+
+.district-detail p {
+  color: #647568;
+  margin: 0;
+}
+
+@media (max-width: 550px) {
+  .district-selector button {
+    padding: 9px 12px;
+    font-size: 13px;
+  }
+}
+
+.district-recommendations {
+  margin: 35px 0;
+}
+
+.district-recommendations-heading {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.district-recommendations-heading span {
+  color: #82936c;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.district-recommendations-heading h2 {
+  color: #285b36;
+  margin-top: 10px;
+}
+
+.recommendation-card {
+  background: #ffffff;
+  border: 1px solid #dce8dc;
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 4px 15px rgba(30, 70, 40, 0.05);
+}
+
+.recommendation-card h3 {
+  color: #285b36;
+  margin: 12px 0;
+}
+
+.recommendation-card p {
+  color: #526456;
+  line-height: 1.7;
+}
+
+.recommendation-crops {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 15px 0 22px;
+}
+
+.recommendation-crops span {
+  background: #edf5ee;
+  color: #285b36;
+  border: 1px solid #d5e5d8;
+  border-radius: 20px;
+  padding: 8px 13px;
+  font-size: 13px;
+}
+
+.recommendation-source {
+  margin-top: 18px;
+  font-size: 12px;
+}
+
+.recommendation-source a {
+  color: #287b48;
+  text-decoration: underline;
+}
+.top-language-switch {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding: 15px 5%;
+  background: #f7faf5;
+}
+
+.top-language-switch button {
+  padding: 9px 18px;
+  border: 1px solid #cbdccf;
+  border-radius: 9px;
+  background: white;
+  color: #285b36;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.top-language-switch button.active {
+  background: #285b36;
+  color: white;
+  border-color: #285b36;
+}
+
+.personalized-farming-section {
+  margin-bottom: 40px;
+}
+
+.personalized-heading {
+  margin-bottom: 18px;
+}
+
+.personalized-heading > span {
+  color: #62856a;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.personalized-heading h2 {
+  color: #285b36;
+  margin: 10px 0;
+}
+
+.personalized-heading p {
+  color: #647568;
+}
+
+.personalized-profile-card {
+  background: #edf5ee;
+  border: 1px solid #d5e5d8;
+  border-radius: 16px;
+  padding: 24px;
+}
+
+.personalized-profile-card h3 {
+  color: #285b36;
+  margin-bottom: 18px;
+}
+
+.personalized-details {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.personalized-details p,
+.personalized-crop-match p {
+  color: #465b4b;
+  line-height: 1.6;
+}
+
+.personalized-crop-match {
+  border-top: 1px solid #d5e5d8;
+  padding-top: 18px;
+  margin-top: 15px;
+}
+
+.personalized-crop-match h4 {
+  color: #285b36;
+  margin-bottom: 12px;
+}
+
+.personalized-edit-link {
+  display: inline-block;
+  margin-top: 20px;
+  color: #285b36;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.personalized-edit-link:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .personalized-profile-card {
+    padding: 17px;
+  }
+}
